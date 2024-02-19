@@ -24,3 +24,11 @@ Node.js utiliza la arquitectura «Single Threaded Event Loop» para manejar múl
 
   6. **Retorno de las Solicitudes Bloqueadas:** Una vez que el trabajador ha terminado su tarea, le informa al jefe, y el jefe pone la solicitud de nuevo 
      en la cola. Esto asegura que el proceso general no se bloquee y que todas las solicitudes sean atendidas.
+
+#### ¿Qué es Express?
+Express.js es como un kit de construcción minimalista para construir el backend de tu sitio web. En lugar de empezar desde cero, Express.js te proporciona todas las herramientas básicas que necesitas para crear un backend sólido. Además piensa en Express.js como un mapa que te muestra cómo llegar a diferentes partes de tu sitio web. 
+
+Con Express.js, puedes definir fácilmente qué sucede cuando alguien visita diferentes URLs en tu sitio, como qué página ven o qué datos obtienen. No contento con eso es como un conjunto de bloques de construcción LEGO. Puedes agregar fácilmente nuevas características y funcionalidades a tu backend utilizando componentes adicionales (llamados middleware) que se conectan sin problemas.
+
+Proporciona una herramienta de interfaz de línea de comandos Node Package Manager (NPM), donde los desarrolladores pueden obtener paquetes desarrollados. También obliga a los desarrolladores a seguir el principio de No te repitas (DRY).
+ El principio DRY pretende reducir la repetición de patrones de software, sustituyéndolos por abstracciones, o utilizando normalizaciones de datos para evitar la redundancia. 
