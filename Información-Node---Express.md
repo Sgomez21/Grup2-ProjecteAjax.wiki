@@ -20,8 +20,7 @@ Node.js utiliza la arquitectura «Single Threaded Event Loop» para manejar múl
 
   5. **Solicitudes con Operaciones de Bloqueo:** Pero, si la solicitud necesita hacer algo complicado que lleva tiempo (como leer un archivo grande), el 
      jefe no quiere quedarse esperando. Entonces, él llama a uno de los empleados adicionales (un trabajador) del grupo de trabajadores y le asigna la 
-     tarea. Mientras tanto, el jefe puede seguir revisando otras solicitudes en la cola.6. Los hilos internos disponibles son limitados. Este grupo de 
-     hilos auxiliares se llama grupo de trabajadores.
+     tarea. Mientras tanto, el jefe puede seguir revisando otras solicitudes en la cola.
 
   6. **Retorno de las Solicitudes Bloqueadas:** Una vez que el trabajador ha terminado su tarea, le informa al jefe, y el jefe pone la solicitud de nuevo 
      en la cola. Esto asegura que el proceso general no se bloquee y que todas las solicitudes sean atendidas.
