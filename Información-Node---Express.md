@@ -2,7 +2,7 @@
 ## ¿Qué és Node y Express?
 ### Node
 
-#### ¿Qué es Node?
+#### ¿Qué es?
 Node.js, que es un entorno de ejecución que incluye todo lo necesario para ejecutar un programa escrito en JavaScript. Es un entorno de ejecución de un solo hilo, solo se ejecuta una tarea o proceso a la vez, de código abierto y multiplataforma para crear aplicaciones de red y del lado del servidor rápidas y escalables además es eficiente y adecuada para aplicaciones en tiempo real. 
 
 #### Arquitectura y funcionamiento
@@ -25,10 +25,23 @@ Node.js utiliza la arquitectura «Single Threaded Event Loop» para manejar múl
   6. **Retorno de las Solicitudes Bloqueadas:** Una vez que el trabajador ha terminado su tarea, le informa al jefe, y el jefe pone la solicitud de nuevo 
      en la cola. Esto asegura que el proceso general no se bloquee y que todas las solicitudes sean atendidas.
 
-#### ¿Qué es Express?
-Express.js es como un kit de construcción minimalista para construir el backend de tu sitio web. En lugar de empezar desde cero, Express.js te proporciona todas las herramientas básicas que necesitas para crear un backend sólido. Además piensa en Express.js como un mapa que te muestra cómo llegar a diferentes partes de tu sitio web. 
+### Express
 
-Con Express.js, puedes definir fácilmente qué sucede cuando alguien visita diferentes URLs en tu sitio, como qué página ven o qué datos obtienen. No contento con eso es como un conjunto de bloques de construcción LEGO. Puedes agregar fácilmente nuevas características y funcionalidades a tu backend utilizando componentes adicionales (llamados middleware) que se conectan sin problemas.
+#### ¿Qué es?
+Express.js es como un conjunto de herramientas que te facilita construir la parte trasera (backend) de tu sitio web. En lugar de empezar desde cero y tener que construir cada parte, Express.js te proporciona todo lo básico que necesitas para hacer un backend sólido.
 
-Proporciona una herramienta de interfaz de línea de comandos Node Package Manager (NPM), donde los desarrolladores pueden obtener paquetes desarrollados. También obliga a los desarrolladores a seguir el principio de No te repitas (DRY).
- El principio DRY pretende reducir la repetición de patrones de software, sustituyéndolos por abstracciones, o utilizando normalizaciones de datos para evitar la redundancia. 
+Imagina que tu sitio web es como una casa. Express.js te da las herramientas básicas para construir esa casa, como las paredes, el techo y las puertas. Pero también te da un mapa que te muestra cómo llegar a diferentes partes de tu casa. Puedes decirle a Express.js qué hacer cuando alguien visite diferentes partes de tu sitio web, como qué página ver o qué información mostrar.
+
+Además, Express.js es como un juego de bloques de construcción LEGO. Puedes añadir fácilmente nuevas características y funcionalidades a tu sitio web utilizando piezas adicionales (llamadas middleware) que se encajan perfectamente con Express.js.
+
+Por último, Express.js te ofrece herramientas adicionales como una interfaz de línea de comandos y el principio DRY. El principio DRY te ayuda a escribir código de manera más eficiente, evitando la repetición innecesaria y haciendo que tu código sea más fácil de mantener y entender.
+
+## Como crear un servicio web en Node y Express
+
+### Node
+
+#### Instalación
+Hay diferentes manera de poder instalar la aplicación. 
+
+##### Windows
+Descargua el [instalador de Windows](https://nodejs.org/en/#home-downloadhead) directamente desde el sitio web [nodejs.org](https://nodejs.org/).
