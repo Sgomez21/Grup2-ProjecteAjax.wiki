@@ -70,10 +70,11 @@ Cuando se inicializa una nueva aplicación, NPM crea automáticamente un archivo
 
 
 ## Como funciona las rutas y crear un servidor
-###¿Qué es un servidor?
+
+### ¿Qué es un servidor?
 Un servidor es responsable de tomar las solicitudes de los clientes a través de su software, realizando el conjunto de tareas requeridas, y finalmente enviando las respuestas a los clientes. Express es un framework que nos ayudará a crear un servidor en Node.
 
-###Ejemplo Hola mundo 
+### Ejemplo Hola mundo 
 Abre tu editor de texto e introduce este código:
 
 // holaMundo.js
@@ -96,7 +97,6 @@ A continuación, ejecutaremos nuestro servidor con el siguiente comando.
 _**node <nombre_del_archivo>.js**_
 
 ### Explicación
-
 Esta parte es la inicialización creamos una variable que le decimos que NPM requiere y es el que estamos utilizando en este caso express, inicializamos la app de express y creamos otra variable que será el puerto donde se abrirá la aplicación. 
 const express = require('express')
 const app = express() // inicialización de la app
