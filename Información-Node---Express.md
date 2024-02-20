@@ -25,6 +25,17 @@ Node.js utiliza la arquitectura «Single Threaded Event Loop» para manejar múl
   6. **Retorno de las Solicitudes Bloqueadas:** Una vez que el trabajador ha terminado su tarea, le informa al jefe, y el jefe pone la solicitud de nuevo 
      en la cola. Esto asegura que el proceso general no se bloquee y que todas las solicitudes sean atendidas.
 
+#### Instalación
+Hay diferentes manera de poder instalar la aplicación. 
+
+##### Windows
+Descargua el [instalador de Windows](https://nodejs.org/en/#home-downloadhead) directamente desde el sitio web [nodejs.org](https://nodejs.org/).
+
+##### Ubuntu
+En Ubuntu 18.04+ puedes instalar Node usando los siguientes comandos.
+**sudo apt update**
+**sudo apt install nodejs**
+
 ### Express
 
 #### ¿Qué es?
@@ -36,12 +47,15 @@ Además, Express.js es como un juego de bloques de construcción LEGO. Puedes a�
 
 Por último, Express.js te ofrece herramientas adicionales como una interfaz de línea de comandos y el principio DRY. El principio DRY te ayuda a escribir código de manera más eficiente, evitando la repetición innecesaria y haciendo que tu código sea más fácil de mantener y entender.
 
+#### Instalación
+Debemos crear una carpeta donde haremos nuestro proyecto e instalaremos los paquetes, ya que express no es un programa en si sino como una extensión.
+
+**mkdir <nombre de la carpeta>**
+**cd <nombre de la carpeta>**
+
+**npm install express@5.0.0-alpha.8 --save**
+
 ## Como crear un servicio web en Node y Express
 
-### Node
 
-#### Instalación
-Hay diferentes manera de poder instalar la aplicación. 
 
-##### Windows
-Descargua el [instalador de Windows](https://nodejs.org/en/#home-downloadhead) directamente desde el sitio web [nodejs.org](https://nodejs.org/).
