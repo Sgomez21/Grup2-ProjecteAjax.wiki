@@ -54,10 +54,10 @@ Por último, Express.js te ofrece herramientas adicionales como una interfaz de 
 #### Instalación
 Debemos crear una carpeta donde haremos nuestro proyecto e instalaremos los paquetes, ya que express no es un programa en si sino como una extensión.
 ```
-**mkdir <nombre de la carpeta>**
-**cd <nombre de la carpeta>**
+mkdir <nombre de la carpeta>
+cd <nombre de la carpeta>
 
-**npm install express --save**
+npm install express --save
 ```
 
 ## Como crear un servicio web en Node y Express (NPM)
@@ -96,7 +96,7 @@ console.log(`Server listening at http://localhost:${port}`)
 ```
 A continuación, ejecutaremos nuestro servidor con el siguiente comando.
 ```
-_**node <nombre_del_archivo>.js**_
+node <nombre_del_archivo>.js
 
 ```
 ### Explicación
