@@ -57,7 +57,7 @@ Debemos crear una carpeta donde haremos nuestro proyecto e instalaremos los paqu
 **mkdir <nombre de la carpeta>**
 **cd <nombre de la carpeta>**
 
-**npm install express@5.0.0-alpha.8 --save**
+**npm install express --save**
 
 ## Como crear un servicio web en Node y Express (NPM)
 
@@ -69,4 +69,45 @@ Uno de los NPM más populares es **Express** por lo que en la sección anterior 
 Cuando se inicializa una nueva aplicación, NPM crea automáticamente un archivo package.json que consiste en todos los paquetes NPM. Es aquí donde puedes especificar versiones, dependencias y scripts personalizados. Hay una larga lista de comandos que vienen con la utilidad NPM, incluyendo _**publish**_, _**audit**_, _**run**_, y más. Puedes comprobar cómo usarlos usando el comando _**npm help**_.
 
 
+## Como funciona las rutas y crear un servidor
+###¿Qué es un servidor?
+Un servidor es responsable de tomar las solicitudes de los clientes a través de su software, realizando el conjunto de tareas requeridas, y finalmente enviando las respuestas a los clientes. Express es un framework que nos ayudará a crear un servidor en Node.
 
+###Ejemplo Hola mundo 
+Abre tu editor de texto e introduce este código:
+
+// holaMundo.js
+const express = require('express')
+const app = express() // initialize app
+const port = 3000
+
+// GET callback function returns a response message
+app.get('/', (req, res) => {
+res.send('Hello World! Welcome to Node.js')
+})
+
+
+app.listen(port, () => {
+console.log(`Server listening at http://localhost:${port}`)
+})
+
+A continuación, ejecutaremos nuestro servidor con el siguiente comando.
+
+_**node <nombre_del_archivo>.js**_
+
+###Explicación
+Esta parte es la inicialización creamos una variable que le decimos que NPM requiere y es el que estamos utilizando en este caso express, inicializamos la app de express y creamos otra variable que será el puerto donde se abrirá la aplicación. 
+const express = require('express')
+const app = express() // inicialización de la app
+const port = 3000
+
+
+Este pequeño código habla de que en la constante donde hemos inicializado la app le decimos que estamos utilizando el método get para mostrar datos en la ruta _/_ aunque podemos especificar cualquier ruta. El req es una variable interna que contiene cualquier dato que ha recogido de la parte cliente y el res es la respuesta que queremos enviar a la pregunta del req. En este caso solo queremos enviar una respuesta que es el mensaje _Hello World! Welcome to Node.js _  
+app.get('/', (req, res) => {
+res.send('Hello World! Welcome to Node.js')
+})
+
+Por último pero no menos importante tenemos el este párrafo de código que en la variable app le decimos que escuche el puerto que hemos especificado arriba en este caso el 300 y lo mostramos en consola para que ha nosotros sea fácil de abrir. 
+app.listen(port, () => {
+console.log(`Server listening at http://localhost:${port}`)
+})
