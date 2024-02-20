@@ -62,5 +62,11 @@ Debemos crear una carpeta donde haremos nuestro proyecto e instalaremos los paqu
 ## Como crear un servicio web en Node y Express (NPM)
 
 ### ¿Qué es el NPM?
-NPM es el ecosistema de paquetes de Node.js. Es el mayor ecosistema de todas las bibliotecas de código abierto del mundo, con más de un millón de paquetes y creciendo. El uso de NPM es gratuito y miles de desarrolladores de código abierto contribuyen a él diariamente. Puedes gestionar las versiones de tus paquetes, revisar las dependencias e incluso configurar scripts personalizados en tus proyectos a través de esta utilidad de línea de comandos. Uno de los NPM más populares es **Express** por lo que en la sección anterior hemos descargado ya un NPM. 
+NPM es el ecosistema de paquetes de Node.js. Es el mayor ecosistema de todas las bibliotecas de código abierto del mundo, con más de un millón de paquetes y creciendo. El uso de NPM es gratuito y miles de desarrolladores de código abierto contribuyen a él diariamente. Puedes gestionar las versiones de tus paquetes, revisar las dependencias e incluso configurar scripts personalizados en tus proyectos a través de esta utilidad de línea de comandos. 
+
+Uno de los NPM más populares es **Express** por lo que en la sección anterior hemos descargado ya un NPM, pero daré unos tips para complementar la instalación. Se puede especificar la bandera -g (global) si desea instalar un paquete en el contexto global. Esto te permite utilizar el paquete en cualquier lugar de tu máquina.  
+
+Cuando se inicializa una nueva aplicación, NPM crea automáticamente un archivo package.json que consiste en todos los paquetes NPM. Es aquí donde puedes especificar versiones, dependencias y scripts personalizados. Hay una larga lista de comandos que vienen con la utilidad NPM, incluyendo _**publish**_, _**audit**_, _**run**_, y más. Puedes comprobar cómo usarlos usando el comando _**npm help**_.
+
+
 
