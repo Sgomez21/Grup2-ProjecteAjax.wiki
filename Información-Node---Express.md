@@ -95,7 +95,7 @@ A continuación, ejecutaremos nuestro servidor con el siguiente comando.
 
 _**node <nombre_del_archivo>.js**_
 
-###Explicación
+### Explicación
 
 Esta parte es la inicialización creamos una variable que le decimos que NPM requiere y es el que estamos utilizando en este caso express, inicializamos la app de express y creamos otra variable que será el puerto donde se abrirá la aplicación. 
 const express = require('express')
