@@ -53,11 +53,12 @@ Por último, Express.js te ofrece herramientas adicionales como una interfaz de 
 
 #### Instalación
 Debemos crear una carpeta donde haremos nuestro proyecto e instalaremos los paquetes, ya que express no es un programa en si sino como una extensión.
-
+```
 **mkdir <nombre de la carpeta>**
 **cd <nombre de la carpeta>**
 
 **npm install express --save**
+```
 
 ## Como crear un servicio web en Node y Express (NPM)
 
@@ -77,6 +78,7 @@ Un servidor es responsable de tomar las solicitudes de los clientes a través de
 ### Ejemplo Hola mundo 
 Abre tu editor de texto e introduce este código:
 
+```
 // holaMundo.js
 const express = require('express')
 const app = express() // initialize app
@@ -91,24 +93,30 @@ res.send('Hello World! Welcome to Node.js')
 app.listen(port, () => {
 console.log(`Server listening at http://localhost:${port}`)
 })
-
+```
 A continuación, ejecutaremos nuestro servidor con el siguiente comando.
-
+```
 _**node <nombre_del_archivo>.js**_
 
+```
 ### Explicación
 Esta parte es la inicialización creamos una variable que le decimos que NPM requiere y es el que estamos utilizando en este caso express, inicializamos la app de express y creamos otra variable que será el puerto donde se abrirá la aplicación. 
+```
 const express = require('express')
 const app = express() // inicialización de la app
 const port = 3000
-
+```
 
 Este pequeño código habla de que en la constante donde hemos inicializado la app le decimos que estamos utilizando el método get para mostrar datos en la ruta _/_ aunque podemos especificar cualquier ruta. El req es una variable interna que contiene cualquier dato que ha recogido de la parte cliente y el res es la respuesta que queremos enviar a la pregunta del req. En este caso solo queremos enviar una respuesta que es el mensaje _Hello World! Welcome to Node.js _  
+```
 app.get('/', (req, res) => {
 res.send('Hello World! Welcome to Node.js')
 })
+```
 
 Por último pero no menos importante tenemos el este párrafo de código que en la variable app le decimos que escuche el puerto que hemos especificado arriba en este caso el 300 y lo mostramos en consola para que ha nosotros sea fácil de abrir. 
+```
 app.listen(port, () => {
 console.log(`Server listening at http://localhost:${port}`)
 })
+```
