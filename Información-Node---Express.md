@@ -39,6 +39,7 @@ En Ubuntu 18.04+ puedes instalar Node usando los siguientes comandos.
 ### Express
 
 #### ¿Qué es?
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmedium.com%2F%40viral_shah%2Fexpress-middlewares-demystified-f0c2c37ea6a1&psig=AOvVaw099SLa22xi4FSUPExrMei6&ust=1708529678087000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCIC-s5ifuoQDFQAAAAAdAAAAABAY)
 Express.js es como un conjunto de herramientas que te facilita construir la parte trasera (backend) de tu sitio web. En lugar de empezar desde cero y tener que construir cada parte, Express.js te proporciona todo lo básico que necesitas para hacer un backend sólido.
 
 Imagina que tu sitio web es como una casa. Express.js te da las herramientas básicas para construir esa casa, como las paredes, el techo y las puertas. Pero también te da un mapa que te muestra cómo llegar a diferentes partes de tu casa. Puedes decirle a Express.js qué hacer cuando alguien visite diferentes partes de tu sitio web, como qué página ver o qué información mostrar.
