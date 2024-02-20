@@ -1,5 +1,7 @@
 # Node + Express wiki
+
 ## ¿Qué és Node y Express?
+
 ### Node
 
 #### ¿Qué es?
@@ -40,6 +42,7 @@ En Ubuntu 18.04+ puedes instalar Node usando los siguientes comandos.
 
 #### ¿Qué es?
 ![](https://miro.medium.com/v2/resize:fit:786/format:webp/1*kMNzu4zx40QvwQUWa9dCOw.png)
+
 Express.js es como un conjunto de herramientas que te facilita construir la parte trasera (backend) de tu sitio web. En lugar de empezar desde cero y tener que construir cada parte, Express.js te proporciona todo lo básico que necesitas para hacer un backend sólido.
 
 Imagina que tu sitio web es como una casa. Express.js te da las herramientas básicas para construir esa casa, como las paredes, el techo y las puertas. Pero también te da un mapa que te muestra cómo llegar a diferentes partes de tu casa. Puedes decirle a Express.js qué hacer cuando alguien visite diferentes partes de tu sitio web, como qué página ver o qué información mostrar.
@@ -56,7 +59,8 @@ Debemos crear una carpeta donde haremos nuestro proyecto e instalaremos los paqu
 
 **npm install express@5.0.0-alpha.8 --save**
 
-## Como crear un servicio web en Node y Express
+## Como crear un servicio web en Node y Express (NPM)
 
-
+### ¿Qué es el NPM?
+NPM es el ecosistema de paquetes de Node.js. Es el mayor ecosistema de todas las bibliotecas de código abierto del mundo, con más de un millón de paquetes y creciendo. El uso de NPM es gratuito y miles de desarrolladores de código abierto contribuyen a él diariamente. Puedes gestionar las versiones de tus paquetes, revisar las dependencias e incluso configurar scripts personalizados en tus proyectos a través de esta utilidad de línea de comandos. Uno de los NPM más populares es **Express** por lo que en la sección anterior hemos descargado ya un NPM. 
 
